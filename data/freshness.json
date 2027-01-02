@@ -4,43 +4,43 @@
   "changed": "2026-12-28T19:39:51Z"
  },
  "data/meta.json": {
-  "sha": "0213d66a3b52e2c2",
-  "changed": "2027-01-02T04:02:37Z"
+  "sha": "9890eb7e9ef57dbb",
+  "changed": "2027-01-02T11:43:54Z"
  },
  "data/review.enc": {
-  "sha": "97afb1dede654f76",
-  "changed": "2027-01-02T04:02:37Z"
+  "sha": "e516a86f8ae925c7",
+  "changed": "2027-01-02T11:43:54Z"
  },
  "events/data.enc": {
   "sha": "8f6169b43cc82ffe",
   "changed": "2026-12-31T22:50:39Z"
  },
  "growth/data.enc": {
-  "sha": "fa12d044ec2e95e9",
-  "changed": "2027-01-02T04:02:37Z"
+  "sha": "fbd37a549e3e682b",
+  "changed": "2027-01-02T11:43:54Z"
  },
  "manual/data.enc": {
   "sha": "d289e64ea4ced678",
   "changed": "2026-11-15T16:04:38Z"
  },
  "network/data.enc": {
-  "sha": "06cf054de20a5843",
-  "changed": "2027-01-02T04:02:37Z"
+  "sha": "1c6969e9d93640cb",
+  "changed": "2027-01-02T11:43:54Z"
  },
  "newsletter-manual/data.enc": {
   "sha": "491c98478e1f302a",
   "changed": "2026-09-24T22:34:37Z"
  },
  "press/data.enc": {
-  "sha": "3660c5e5be9fff95",
-  "changed": "2027-01-02T04:02:37Z"
+  "sha": "1e33593fd1a2868f",
+  "changed": "2027-01-02T11:43:54Z"
  },
  "prospects/data.enc": {
-  "sha": "80ff47fbe8d037e2",
-  "changed": "2027-01-02T04:02:37Z"
+  "sha": "fbe49c022049f105",
+  "changed": "2027-01-02T11:43:54Z"
  },
  "resharing/data.enc": {
-  "sha": "30e54efdd40a7fee",
-  "changed": "2027-01-02T04:02:37Z"
+  "sha": "ae5fe5d2693036fb",
+  "changed": "2027-01-02T11:43:54Z"
  }
 }
